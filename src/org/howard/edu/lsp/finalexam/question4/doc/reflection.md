@@ -1,0 +1,7 @@
+# Question 4 – Personal Reflection
+
+**1.	If AI can write the code, why are you still pursuing a degree in computer science?**
+
+I originally chose computer science because of the flexibility it offers.  Growing up, I had many interests and I was not sure what I wanted to pursue.  I was introduced to computer science at a young age.  Through this exposure, I saw the multitude of ways I could apply it to my interests and leverage my understanding of tech to work in other industries.  The skills I gain in computer science will help me to move forward in my career long after I leave software engineering.
+
+Additionally, while AI can write code, that does not mean it is capable of doing so unsupervised.  I do not believe it is a coincidence that so many companies have had tech and product failures right after large reductions in staff.  There is a reason that not everyone using AI can be a software engineer.  AI makes mistakes.  It is not perfect because it is made by humans and we are not perfect.  Artificial Intelligence needs guidance and correction and when left without it we ended up with tech blackouts, as seen across the U.S. over the past couple of weeks.  In order to properly provide that guidance, I must study computer science.
